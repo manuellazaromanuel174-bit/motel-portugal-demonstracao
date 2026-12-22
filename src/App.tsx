@@ -141,7 +141,6 @@ export default function App() {
     }
   ];
 
-  // Calculate nights and estimated total
   const selectedRoom = rooms.find(r => r.id === selectedRoomId) || rooms[1];
   
   const calculateNights = () => {
@@ -176,7 +175,7 @@ export default function App() {
       `• *Hóspedes:* ${guestCount}\n` +
       `• *Total Estimado:* ${estimatedTotal}€ (Exemplo)\n` +
       `• *Observações:* ${observations || 'Nenhuma'}\n\n` +
-      `Pedido através do site de demonstração Motel Portugal.`
+      `Pedido através do site de demonstração Casa Atlântica.`
     );
     window.open(`https://wa.me/244928384383?text=${message}`, '_blank');
   };
@@ -187,7 +186,7 @@ export default function App() {
       <div className="bg-[#133833] border-b border-[#c5a059]/30 text-[#f4eee1] text-xs md:text-sm py-2 px-4 text-center font-medium tracking-wide">
         <span className="inline-flex items-center gap-1.5 justify-center">
           <Info className="w-4 h-4 text-[#c5a059] shrink-0" />
-          <span>Site de demonstração — preços e imagens de exemplo. Localização genérica: Portugal.</span>
+          <span>Website de demonstração — preços e imagens de exemplo. Localização genérica: Portugal.</span>
         </span>
       </div>
 
@@ -195,13 +194,13 @@ export default function App() {
       <header className="sticky top-0 z-40 bg-[#0b2320]/95 backdrop-blur-md border-b border-[#1f4a43]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-8">
           {/* Brand Zone */}
-          <a href="#" className="flex items-center gap-2 text-xl font-bold tracking-tight text-[#fdfbf7] whitespace-nowrap shrink-0 group">
-            <div className="w-10 h-10 rounded-lg bg-[#133833] border border-[#c5a059]/40 flex items-center justify-center text-[#c5a059] font-serif text-xl shadow-md group-hover:border-[#c5a059] transition-colors">
-              M
+          <a href="#" className="flex items-center gap-3 text-xl font-bold tracking-tight text-[#fdfbf7] whitespace-nowrap shrink-0 group">
+            <div className="w-10 h-10 rounded-lg bg-[#133833] border border-[#c5a059]/50 flex items-center justify-center text-[#c5a059] font-serif text-xl shadow-md group-hover:border-[#c5a059] transition-colors">
+              CA
             </div>
             <div className="flex flex-col">
-              <span className="font-serif tracking-wide text-lg">Motel Portugal</span>
-              <span className="text-[10px] tracking-widest text-[#c5a059] uppercase font-sans">Demonstração</span>
+              <span className="font-serif tracking-wide text-base sm:text-lg">Casa Atlântica</span>
+              <span className="text-[10px] tracking-widest text-[#c5a059] uppercase font-sans">Suites & Hospedaria</span>
             </div>
           </a>
 
@@ -217,7 +216,7 @@ export default function App() {
           {/* Primary Action Zone */}
           <div className="hidden md:flex items-center gap-4 shrink-0">
             <a
-              href="https://wa.me/244928384383?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20sobre%20o%20site%20de%20demonstração%20Motel%20Portugal."
+              href="https://wa.me/244928384383?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20sobre%20o%20site%20de%20demonstração%20Casa%20Atlântica."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#0b2320] bg-[#c5a059] rounded-lg hover:bg-[#d4af37] transition-all shadow-lg shadow-[#c5a059]/20 whitespace-nowrap shrink-0"
@@ -279,7 +278,7 @@ export default function App() {
             </nav>
             <div className="pt-2">
               <a
-                href="https://wa.me/244928384383?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20sobre%20o%20site%20de%20demonstração%20Motel%20Portugal."
+                href="https://wa.me/244928384383?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20sobre%20o%20site%20de%20demonstração%20Casa%20Atlântica."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold uppercase tracking-wider text-[#0b2320] bg-[#c5a059] rounded-lg shadow-md"
@@ -298,7 +297,7 @@ export default function App() {
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1800&q=85"
-            alt="Motel Portugal - Suíte de Luxo"
+            alt="Casa Atlântica - Suíte de Luxo"
             className="w-full h-full object-cover object-center"
             referrerPolicy="no-referrer"
           />
@@ -317,7 +316,7 @@ export default function App() {
           </h1>
 
           <p className="text-lg sm:text-xl text-[#f4eee1]/90 font-sans max-w-2xl mx-auto mb-10 leading-relaxed font-light">
-            Um refúgio de sofisticação, discrição e bem-estar. Descubra suítes de alto padrão desenhadas para momentos memoráveis.
+            Casa Atlântica — Um refúgio de sofisticação, discrição e bem-estar. Descubra suítes de alto padrão desenhadas para momentos memoráveis.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto mb-16">
@@ -329,7 +328,7 @@ export default function App() {
               <ArrowRight className="w-4 h-4" />
             </a>
             <a
-              href="https://wa.me/244928384383?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20sobre%20o%20site%20de%20demonstração%20Motel%20Portugal."
+              href="https://wa.me/244928384383?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20sobre%20o%20site%20de%20demonstração%20Casa%20Atlântica."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 text-sm font-semibold uppercase tracking-wider text-[#fdfbf7] bg-[#133833]/90 hover:bg-[#133833] border border-[#c5a059]/40 rounded-xl transition-all shadow-lg backdrop-blur-sm"
@@ -382,7 +381,7 @@ export default function App() {
               <div className="relative rounded-2xl overflow-hidden border border-[#c5a059]/30 shadow-2xl aspect-[4/3]">
                 <img
                   src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1400&q=85"
-                  alt="Experiência de luxo Motel Portugal"
+                  alt="Experiência de luxo Casa Atlântica"
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
                 />
@@ -401,13 +400,13 @@ export default function App() {
 
             <div className="space-y-6">
               <div className="inline-flex items-center gap-2 text-[#c5a059] text-xs font-semibold uppercase tracking-widest">
-                <span>A Experiência Motel Portugal</span>
+                <span>A Experiência Casa Atlântica</span>
               </div>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold tracking-tight text-[#fdfbf7] leading-tight">
                 Privacidade, sofisticação e conforto sem igual
               </h2>
               <p className="text-base sm:text-lg text-[#f4eee1]/85 font-sans leading-relaxed">
-                Este espaço demonstra o padrão ideal de acolhimento e requinte hoteleiro em Portugal. Cada detalhe é pensado para proporcionar uma estadia relaxante, com rigorosos padrões de limpeza, atendimento discreto e instalações de última geração.
+                A Casa Atlântica demonstra o padrão ideal de acolhimento e requinte hoteleiro em Portugal. Cada detalhe é pensado para proporcionar uma estadia relaxante, com rigorosos padrões de limpeza, atendimento discreto e instalações de última geração.
               </p>
               <div className="grid grid-cols-2 gap-6 pt-4 border-t border-[#1f4a43]">
                 <div>
@@ -456,7 +455,7 @@ export default function App() {
         </div>
 
         {/* Room Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           {rooms
             .filter((room) => {
               if (roomFilter === 'clássico') return room.id === 'quarto-classico';
@@ -466,10 +465,10 @@ export default function App() {
             .map((room) => (
               <div
                 key={room.id}
-                className="bg-[#0f3832] border border-[#1f4a43] rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between group hover:border-[#c5a059]/60 transition-all duration-300"
+                className="bg-[#0f3832] border border-[#1f4a43] rounded-3xl overflow-hidden shadow-2xl flex flex-col justify-between group hover:border-[#c5a059]/60 transition-all duration-300"
               >
                 <div>
-                  {/* Room Image */}
+                  {/* Room Image Top */}
                   <div className="relative aspect-[16/10] overflow-hidden">
                     <img
                       src={room.image}
@@ -477,24 +476,27 @@ export default function App() {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                       referrerPolicy="no-referrer"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0f3832] via-transparent to-transparent opacity-80" />
-                    <div className="absolute top-4 right-4 bg-[#0b2320]/90 backdrop-blur-md border border-[#c5a059]/40 px-3.5 py-1.5 rounded-lg text-[#c5a059] font-serif font-bold text-sm shadow-lg">
-                      Desde {room.price}€<span className="text-[10px] font-sans font-normal opacity-85">/noite</span>
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0f3832] via-transparent to-transparent opacity-85" />
+                    
+                    {/* Price Badge prominently visible */}
+                    <div className="absolute top-4 right-4 bg-[#0b2320]/95 backdrop-blur-md border border-[#c5a059]/60 px-4 py-2 rounded-xl text-[#c5a059] font-serif font-bold text-base shadow-2xl">
+                      desde {room.price}€ <span className="text-xs font-sans font-normal text-[#fdfbf7]/90">/noite</span>
                     </div>
-                    <div className="absolute top-4 left-4 bg-[#133833]/90 backdrop-blur-md border border-[#1f4a43] px-3 py-1 rounded-md text-[11px] text-[#f4eee1]">
+
+                    <div className="absolute top-4 left-4 bg-[#133833]/90 backdrop-blur-md border border-[#1f4a43] px-3 py-1 rounded-md text-[11px] font-medium text-[#f4eee1]">
                       Preço de exemplo
                     </div>
                   </div>
 
                   {/* Room Details */}
                   <div className="p-6 sm:p-8">
-                    <div className="flex items-center gap-3 text-xs text-[#c5a059] font-medium uppercase tracking-wider mb-2">
+                    <div className="flex items-center gap-3 text-xs text-[#c5a059] font-semibold uppercase tracking-wider mb-2">
                       <span>{room.capacity}</span>
                       <span aria-hidden="true">·</span>
                       <span>{room.size}</span>
                     </div>
 
-                    <h3 className="text-2xl font-serif font-bold text-[#fdfbf7] mb-2">
+                    <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#fdfbf7] mb-2">
                       {room.name}
                     </h3>
                     <p className="text-sm font-medium text-[#c5a059]/90 mb-4">
@@ -509,7 +511,7 @@ export default function App() {
                       {room.amenities.map((amenity, idx) => (
                         <span
                           key={idx}
-                          className="px-2.5 py-1 bg-[#133833] border border-[#1f4a43] rounded-md text-xs text-[#f4eee1]/90 font-medium"
+                          className="px-3 py-1.5 bg-[#133833] border border-[#1f4a43] rounded-lg text-xs text-[#f4eee1]/95 font-medium shadow-sm"
                         >
                           {amenity}
                         </span>
@@ -519,10 +521,10 @@ export default function App() {
                 </div>
 
                 {/* Card Action */}
-                <div className="px-6 pb-6 pt-0">
+                <div className="px-6 sm:px-8 pb-8 pt-0">
                   <button
                     onClick={() => handleSelectRoomAndScroll(room.id)}
-                    className="w-full flex items-center justify-center gap-2 py-3.5 px-4 text-xs font-semibold uppercase tracking-wider bg-[#133833] hover:bg-[#c5a059] text-[#fdfbf7] hover:text-[#0b2320] border border-[#c5a059]/30 rounded-xl transition-all shadow-md group"
+                    className="w-full flex items-center justify-center gap-2 py-4 px-6 text-sm font-semibold uppercase tracking-wider bg-[#133833] hover:bg-[#c5a059] text-[#fdfbf7] hover:text-[#0b2320] border border-[#c5a059]/40 rounded-xl transition-all shadow-lg group"
                   >
                     <span>Pedir reserva</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -581,7 +583,7 @@ export default function App() {
             Espaços e Detalhes
           </h2>
           <p className="text-[#f4eee1]/80 text-base sm:text-lg font-light">
-            Clique em qualquer imagem para ampliar e explorar o ambiente do motel.
+            Clique em qualquer imagem para ampliar e explorar o ambiente da Casa Atlântica.
           </p>
         </div>
 
@@ -684,7 +686,7 @@ export default function App() {
 
       {/* Booking / Demo Request Section */}
       <section id="reservar-demo" className="py-20 lg:py-32 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#0f3832] border border-[#c5a059]/40 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+        <div className="bg-[#0f3832] border border-[#c5a059]/40 rounded-3xl p-6 sm:p-12 shadow-2xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-[#c5a059]/5 rounded-full blur-3xl pointer-events-none" />
 
           <div className="text-center max-w-2xl mx-auto mb-10">
@@ -711,7 +713,7 @@ export default function App() {
                   value={guestName}
                   onChange={(e) => setGuestName(e.target.value)}
                   placeholder="Ex: João Silva"
-                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3 text-[#fdfbf7] placeholder-[#f4eee1]/30 text-sm outline-none transition-colors"
+                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3.5 text-[#fdfbf7] placeholder-[#f4eee1]/30 text-sm outline-none transition-colors"
                 />
               </div>
 
@@ -723,7 +725,7 @@ export default function App() {
                 <select
                   value={selectedRoomId}
                   onChange={(e) => setSelectedRoomId(e.target.value)}
-                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3 text-[#fdfbf7] text-sm outline-none transition-colors"
+                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3.5 text-[#fdfbf7] text-sm outline-none transition-colors"
                 >
                   {rooms.map((r) => (
                     <option key={r.id} value={r.id}>
@@ -742,7 +744,7 @@ export default function App() {
                   type="date"
                   value={checkInDate}
                   onChange={(e) => setCheckInDate(e.target.value)}
-                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3 text-[#fdfbf7] text-sm outline-none transition-colors"
+                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3.5 text-[#fdfbf7] text-sm outline-none transition-colors"
                 />
               </div>
 
@@ -755,7 +757,7 @@ export default function App() {
                   type="date"
                   value={checkOutDate}
                   onChange={(e) => setCheckOutDate(e.target.value)}
-                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3 text-[#fdfbf7] text-sm outline-none transition-colors"
+                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3.5 text-[#fdfbf7] text-sm outline-none transition-colors"
                 />
               </div>
 
@@ -767,7 +769,7 @@ export default function App() {
                 <select
                   value={guestCount}
                   onChange={(e) => setGuestCount(e.target.value)}
-                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3 text-[#fdfbf7] text-sm outline-none transition-colors"
+                  className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3.5 text-[#fdfbf7] text-sm outline-none transition-colors"
                 >
                   <option value="1">1 Hóspede</option>
                   <option value="2">2 Hóspedes</option>
@@ -777,11 +779,11 @@ export default function App() {
               </div>
 
               {/* Estimated Total Display */}
-              <div className="bg-[#0b2320] border border-[#c5a059]/30 rounded-xl p-4 flex flex-col justify-center">
+              <div className="bg-[#0b2320] border border-[#c5a059]/40 rounded-xl p-4 flex flex-col justify-center shadow-md">
                 <span className="text-[11px] font-semibold uppercase tracking-wider text-[#c5a059]">Total Estimado (Exemplo)</span>
                 <div className="flex items-baseline gap-2 mt-1">
-                  <span className="text-2xl font-serif font-bold text-[#fdfbf7]">{estimatedTotal}€</span>
-                  <span className="text-xs text-[#f4eee1]/70">({nights} {nights === 1 ? 'noite' : 'noites'} x {selectedRoom.price}€)</span>
+                  <span className="text-3xl font-serif font-bold text-[#fdfbf7]">{estimatedTotal}€</span>
+                  <span className="text-xs text-[#f4eee1]/80">({nights} {nights === 1 ? 'noite' : 'noites'} x {selectedRoom.price}€)</span>
                 </div>
               </div>
             </div>
@@ -796,14 +798,14 @@ export default function App() {
                 value={observations}
                 onChange={(e) => setObservations(e.target.value)}
                 placeholder="Ex: Pedido de pequeno-almoço na suíte..."
-                className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3 text-[#fdfbf7] placeholder-[#f4eee1]/30 text-sm outline-none transition-colors resize-none"
+                className="w-full bg-[#0b2320] border border-[#1f4a43] focus:border-[#c5a059] rounded-xl px-4 py-3.5 text-[#fdfbf7] placeholder-[#f4eee1]/30 text-sm outline-none transition-colors resize-none"
               />
             </div>
 
             {/* Contact Info Notice */}
             <div className="bg-[#0b2320]/80 border border-[#1f4a43] p-4 rounded-xl flex items-start gap-3">
               <Info className="w-5 h-5 text-[#c5a059] shrink-0 mt-0.5" />
-              <div className="text-xs text-[#f4eee1]/80 space-y-1">
+              <div className="text-xs text-[#f4eee1]/85 space-y-1">
                 <p><strong className="text-[#fdfbf7]">Contacto demo:</strong> WhatsApp TULU <span className="text-[#c5a059] font-mono">+244 928 384 383</span></p>
                 <p>O botão abaixo abrirá o WhatsApp com a mensagem preenchida. <strong>Nenhum envio automático é efetuado sem o seu clique.</strong></p>
               </div>
@@ -880,9 +882,9 @@ export default function App() {
         <div className="max-w-7xl mx-auto space-y-6">
           <div className="flex items-center justify-center gap-2 text-xl font-bold tracking-tight text-[#fdfbf7]">
             <div className="w-8 h-8 rounded-lg bg-[#133833] border border-[#c5a059]/40 flex items-center justify-center text-[#c5a059] font-serif text-lg">
-              M
+              CA
             </div>
-            <span className="font-serif">Motel Portugal — Demonstração</span>
+            <span className="font-serif">Casa Atlântica — Suites & Hospedaria</span>
           </div>
 
           <p className="text-xs sm:text-sm text-[#f4eee1]/70 max-w-xl mx-auto font-light">
@@ -890,7 +892,7 @@ export default function App() {
           </p>
 
           <div className="pt-6 border-t border-[#1f4a43]/50 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#f4eee1]/60">
-            <p>© 2026 Motel Portugal. Todos os direitos reservados para efeitos de demonstração.</p>
+            <p>© 2026 Casa Atlântica. Todos os direitos reservados para efeitos de demonstração.</p>
             <p className="text-[#c5a059] font-medium">Demonstração criada pela TULU</p>
           </div>
         </div>
@@ -898,7 +900,7 @@ export default function App() {
 
       {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/244928384383?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20sobre%20o%20site%20de%20demonstração%20Motel%20Portugal."
+        href="https://wa.me/244928384383?text=Olá!%20Gostaria%20de%20obter%20mais%20informações%20sobre%20o%20site%20de%20demonstração%20Casa%20Atlântica."
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#22bf5b] text-white p-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-110 flex items-center justify-center group"
